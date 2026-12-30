@@ -46,16 +46,16 @@ main{padding-block:20px 48px}
 <style>
 .pick{display:flex;gap:10px;align-items:center;margin-bottom:12px}.pick input{flex:1;height:46px;border:1px solid #22232555;border-radius:4px;background:var(--card);padding:0 18px;font-size:16px}
 .btn{border:0;background:var(--red);color:#fff;font-weight:600;border-radius:4px;min-height:46px;padding:0 20px;flex:none}
-.orla{display:flex;gap:4px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin}
+.f{background:#242528!important;overflow:hidden}.f svg{width:100%;height:100%;fill:var(--c);display:block}.orla{display:flex;gap:4px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin}
 .m{flex:none;width:82px;border:0;background:none;padding:4px 0;font-size:14px;font-weight:600;line-height:1.15;text-align:center}
 .f{display:grid;place-items:center;width:60px;height:60px;margin:0 auto 5px;border-radius:50%;background:var(--c);color:#222325;font:500 21px "Instrument Sans",sans-serif;box-shadow:0 0 0 1px #22232540}
 .m[aria-pressed=true] .f{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--red)}
-.dead .f{background:none;border:1px dashed #22232588;box-shadow:none;color:var(--soft)}#st .dead .f{background:var(--card)}#st .me .f{background:var(--red);color:#fff}
+.dead .f{background:none;border:1px dashed #22232588;box-shadow:none;color:var(--soft)}.dead .f svg{opacity:.45}#st .me .f{background:var(--red)!important}#st .me .f svg{fill:#fff}
 .two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;align-items:start}
 .net{background:var(--card);border-radius:4px;overflow:hidden}
 .fil{display:flex;flex-wrap:wrap;gap:6px;padding:12px 12px 0}
 .fil button{border:2px solid var(--k);background:none;border-radius:4px;min-height:44px;padding:0 13px;font-size:14px;font-weight:600}.fil button[aria-pressed=true]{background:var(--k);color:var(--card)}
-#st{position:relative;height:clamp(540px,62vw,650px)}#st svg{position:absolute;inset:0;width:100%;height:100%}
+#st{position:relative;height:clamp(540px,62vw,650px)}#st>svg{position:absolute;inset:0;width:100%;height:100%}
 #st .m{position:absolute;transform:translate(-50%,-34px);width:88px}#st .m:hover b{text-decoration:underline;text-underline-offset:3px}
 #st .m b{position:relative;display:inline-block;background:var(--card);padding:0 4px;border-radius:6px}
 #st .m i{display:table;margin:0 auto;padding:0 4px;background:var(--card);position:relative;font:600 13px "Instrument Sans",sans-serif;color:var(--k)}
@@ -401,7 +401,11 @@ try{S={...S,...JSON.parse(localStorage.comsi||"{}")}}catch{}
 const tx=e=>S.lim==10?e.x:e.t=="f"?e.x.split(".")[0]+".":({l:"Una història d’amor",a:"Una amistat o una relació de feina",k:"Un conflicte"})[e.t]+` que comença a la T${e.s}.`;
 const nm=i=>P[i][0],has=i=>P[i]&&P[i][1]<=S.lim,ids=()=>Object.keys(P).filter(has),dead=i=>D[i]<=S.lim;
 const lk=()=>L.filter(e=>e.s<=S.lim&&has(e.a)&&has(e.b)),of=i=>lk().filter(e=>e.a==i||e.b==i).map(e=>({...e,o:e.a==i?e.b:e.a}));
-const face=i=>`<span class="f" style="--c:${G[P[i][2]]}" aria-hidden="true">${i=="tpetit"?"Tp":nm(i).slice(0,2)}</span>`;
+const FEM=new Set("gemma marta silvia eva noe cati carla patri anna julia naiara lena zoe virginia joana helena paz irene xesca gina lidia marga celia cristina pili marina raquel neus cinta laia vero empar gloria janina martina clara ainhoa diana itziar foix cloe sabina korinna etna maite feli claudia ona flavia bibi bet".split(" "));
+const SH={
+f0:'<path d="M30 9c10 0 14 7 14 15 0 7 3 12 1 19-4 3-26 3-30 0-2-7 1-12 1-19 0-8 4-15 14-15z"/>',f1:'<path d="M30 9c9 0 13 6 13 14 0 5 2 8 1 12-4 3-24 3-28 0-1-4 1-7 1-12 0-8 4-14 13-14z"/>',f2:'<circle cx="30" cy="8" r="5.5"/><path d="M18 27v-5a12 12.500 0 0 1 24 0v5z"/>',f3:'<path d="M18 27v-5a12 12.500 0 0 1 24 0v2c6 3 7 12 4 19-4-3-4-9-6-14z"/>',
+m0:'<path d="M18.500 23v-3a11.500 11.500 0 0 1 23 0v3z"/>',m1:'<path d="M18 22c-1-10 6-14 13-13 8-1 12 5 11 13z"/>',m2:'<circle cx="22" cy="15" r="5"/><circle cx="30" cy="11.500" r="5.500"/><circle cx="38" cy="15" r="5"/><circle cx="19.500" cy="21" r="3.500"/><circle cx="40.500" cy="21" r="3.500"/>',m3:'<path d="M20 24h20v5c0 7-4 11-10 11s-10-4-10-11z"/>'};
+const face=i=>{const k=[...i].reduce((a,c)=>a+c.charCodeAt(0),0)%4;return `<span class="f" style="--c:${G[P[i][2]]}" aria-hidden="true"><svg viewBox="0 0 60 60"><ellipse cx="30" cy="24" rx="10.500" ry="12.500"/><path d="M25 32h10v9c10 1 18 6 19 19H6c1-13 9-18 19-19z"/>${SH[(FEM.has(i)?"f":"m")+k]}</svg></span>`};
 const med=(i,x="",in2="")=>`<button class="m ${dead(i)?"dead":""}" data-id="${i}" ${x}>${face(i)}<b>${nm(i)}${dead(i)?" †":""}</b>${in2}</button>`;
 const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const save=()=>{try{localStorage.comsi=JSON.stringify(S)}catch{}};
@@ -420,7 +424,6 @@ if(!(S.b in from)){$("path").innerHTML="<strong>No hi ha cap camí</strong><p>Fi
 let h="",c=S.b,n=0;while(from[c]){h=`<p style="--k:var(${K[from[c].e.t][1]})">${tx(from[c].e)}</p>`+med(c)+h;c=from[c].c;n++}
 $("path").innerHTML=`<strong>${n?`Els separ${n>1?"en":"a"} ${n} ${n>1?"passos":"pas"}`:"És la mateixa persona"}</strong>`+med(S.a)+h}
 function temps(){$("te").innerHTML=T.map((t,j)=>j<S.lim?`<article><h3>T${j+1}<small>${t[0]}</small></h3><dl>${["Amors i ruptures","Família i secrets","Feina, delictes i drames","Com acaba"].map((h,k)=>`<dt>${h}</dt><dd>${t[k+1]}</dd>`).join("")}</dl><p>${out(`https://www.3cat.cat/3cat/com-si-fos-ahir/capitols/temporada/${j+1}/`,`Capítols de la T${j+1} a 3Cat`)}</p></article>`:`<article class="lock"><h3>T${j+1}</h3><p>Amagada per evitar espòilers.</p></article>`).join("")}
-const FEM=new Set("gemma marta silvia eva noe cati carla patri anna julia naiara lena zoe virginia joana helena paz irene xesca gina lidia marga celia cristina pili marina raquel neus cinta laia vero empar gloria janina martina clara ainhoa diana itziar foix cloe sabina korinna etna maite feli claudia ona flavia bibi bet".split(" "));
 const art=i=>/^[aeiouh]/.test(norm(nm(i)))?"l’"+nm(i):(FEM.has(i)?"la ":"el ")+nm(i);
 const more=n=>n?`<article><span></span><p>${n>1?"N’hi ha "+n+" més, amagats":"N’hi ha un més, amagat"} per evitar espòilers.</p></article>`:"";
 function grans(){const b=B.filter(x=>x[2]<=S.lim);$("gr").innerHTML=b.map(([t,q,,x,y,c])=>`<article><span class="s">${q}</span><div><h3>${t}</h3><p>${x}</p></div><div><small>A qui va esquitxar</small><p>${y}</p><div class="ch">${c.split(" ").filter(has).map(i=>`<button data-id="${i}">${nm(i)}</button>`).join("")}</div></div></article>`).join("")+more(B.length-b.length)}
