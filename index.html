@@ -79,7 +79,7 @@ main{padding-block:20px 48px}
 </style>
 <section id="vm"><div class="mh"><p>Al centre, la colla i les seves parelles. A dalt, els altres amors. A baix, fills, família i més embolics. Toca un nom per obrir-ne la fitxa.</p><button class="btn" id="zm">Veure’l sencer</button></div>
 <div class="map" id="map" tabindex="0" aria-label="Mapa de personatges"><div id="mg"></div></div>
-<p class="key"><span><i style="background:var(--ink)"></i>La colla</span><span><i style="border-top:2px solid var(--red);height:0;vertical-align:4px"></i>Amor o embolic</span><span><i style="border-top:1.25px solid var(--ink);height:0;vertical-align:4px"></i>Família</span><span>† Ha mort</span><span>T5: des de la temporada 5</span></p></section>
+<p class="key"><span><i style="background:var(--ink)"></i>La colla</span><span><i style="border-top:2px solid var(--red);height:0;vertical-align:4px"></i>Amor o embolic</span><span><i style="border-top:1.25px solid var(--ink);height:0;vertical-align:4px"></i>Família</span><span>† Ha mort</span><span>T5: des de la temporada 5</span><span>ara: parella actual</span></p></section>
 <section id="vp"><div class="pick"><input id="q" type="search" placeholder="Busca un personatge" aria-label="Busca un personatge" autocomplete="off"><button class="btn" id="rnd">A l’atzar</button></div>
 <div class="orla" id="orla"></div>
 <div class="two"><div class="net"><div class="fil" id="fil"></div><div id="st"></div></div><article class="fit" id="fit" aria-live="polite"></article></div></section>
@@ -198,7 +198,7 @@ marta edu l 3 Socis, joc i alguna cosa més.
 marta enric l 3 Relació amb un mosso que acaba en ruptura.
 marta agusti l 6 Una cita que no acaba bé.
 marta salva l 6 Formen una família acollint el Joel. Se separen a la T9.
-marta jon l 9 Es coneixen a la T9 i, amb alts i baixos, continuen junts.
+marta jon l 9 Es coneixen a la T9 i són parella.
 marta joel f 7 L’acull a casa.
 marta esteve k 8 Ell la segresta fins que els Mossos el detenen.
 marta gina a 4 Còmplices i amigues.
@@ -341,7 +341,7 @@ quique:[[9,"L’Hugh diu que és el pare de l’Adrià."]],
 gina:[[8,"L’Àlvar l’estafa i es baralla per l’herència de la tieta Matilde."],[9,"Rep un tret."]],
 lena:[[10,"Entra a l’empresa familiar i la mare la fa fora de casa."]]};
 const D={ferran:1,irene:3,eudald:4,quim:6,virginia:7,bet:7,ainhoa:7,liam:9,agusti:10};
-const N={andreu:"Torna amb la Neus per Nadal.",gemma:"A punt de marxar amb el Fede, sense saber què amaga.",marta:"Accepta l’Alfred a la família.",miquel:"En pausa amb la Noe.",noe:"A l’Índia, per feina.",silvia:"A la universitat, començant de nou.",jordi:"A la República Dominicana amb la Janina.",eva:"S’acomiada de l’Agustí.",litus:"Aprenent a ser l’Eusebi.",ivan:"A les Canàries amb el Kilian.",carla:"A Buenos Aires amb el Nico.",tpetit:"Carrega amb la mort del Liam.",naiara:"Carrega amb el secret del seu germà.",lena:"Torna amb el Valeri.",valeri:"Torna amb la Lena.",marga:"A Nova York, sense la filla."};
+const N={andreu:"Torna amb la Neus per Nadal.",gemma:"A punt de marxar amb el Fede, sense saber què amaga.",marta:"Amb el Jon, i acceptant l’Alfred a la família.",miquel:"En pausa amb la Noe.",noe:"A l’Índia, per feina.",silvia:"A la universitat, començant de nou.",jordi:"A la República Dominicana amb la Janina.",eva:"S’acomiada de l’Agustí.",litus:"Aprenent a ser l’Eusebi.",ivan:"A les Canàries amb el Kilian.",carla:"A Buenos Aires amb el Nico.",tpetit:"Carrega amb la mort del Liam.",naiara:"Carrega amb el secret del seu germà.",lena:"Torna amb el Valeri.",valeri:"Torna amb la Lena.",marga:"A Nova York, sense la filla."};
 const T=[
 ["2017-18","L’Andreu passa per la Gemma, l’Eva i la Marta. El Miquel i la Noe comencen i tots dos són infidels. El Jordi i la Sílvia se separen.","El Vicenç s’embolica amb l’Helena, la vídua del seu fill. L’Andreu descobreix que el Manel anava al cotxe de l’accident. El Litus amaga la mort de la mare.","La Marta fa la guerra als companys d’Adalisa. El Quim acumula deutes i la Cati el deixa.","El Vicenç i l’Helena se’n van a Mèxic amb els nens."],
 ["2018-19","L’Andreu dubta entre la Pili i la Marina. La Marta vol casar-se amb el Mateu, que té una altra família. L’Eva i el Litus se separen un temps.","El Miquel retroba la Clàudia i s’obsessiona a ajudar-la. La Joana refà la vida amb la Paz.","La Gemma i el Miquel es fan socis. La Sílvia obre botiga amb l’Ivan. L’Eva denuncia el professor Valentí.","Negocis, pisos i parelles: tothom comença de zero."],
@@ -402,7 +402,8 @@ function morts(){const m=M.filter(x=>x[0]<=S.lim);$("mo").innerHTML=m.map(([t,i,
 const MC="jordi silvia toni gemma andreu marta miquel noe eva litus".split(" ");
 const nb=(i,t="")=>has(i)?`<button data-id="${i}">${nm(i)}${dead(i)?" †":""}${t?`<small>${t}</small>`:""}</button>`:"";
 const nd=i=>has(i)?`<button class="n ${P[i][2]=="c"?"co":""}" data-id="${i}">${nm(i)}</button>`:"";
-const loves=i=>of(i).filter(e=>e.t=="l"&&!MC.includes(e.o)).sort((a,b)=>a.s-b.s).map(e=>nb(e.o,"T"+e.s)).join("");
+const ARA=["marta jon","andreu neus","gemma fede","jordi janina","ivan kilian"];
+const loves=i=>of(i).filter(e=>e.t=="l"&&!MC.includes(e.o)).sort((a,b)=>a.s-b.s).map(e=>nb(e.o,S.lim==10&&ARA.includes(e.a+" "+e.b)?"ara":"T"+e.s)).join("");
 const bx=(x,t="",c="")=>x?`<div class="bx ${c}">${t?`<span>${t}</span>`:""}${x}</div>`:"";
 function mapa(){const l=S.lim,ed={jordi:[1,"ex"],silvia:[5,"ex"],toni:[5,l>7?"ex":"junts"],gemma:[1,"ex"],andreu:[1,"embolic"],marta:[1,"ex"],miquel:[1,l>9?"pausa":"parella"]},top=MC.slice(0,8),g=(c,x)=>`<div class="${c}">${x}</div>`,j=(...a)=>a.map(i=>nb(i)).join("");
 $("mg").innerHTML=top.map(i=>g("up",has(i)?loves(i):"")).join("")
