@@ -114,20 +114,21 @@ footer{background:var(--blue);color:#fff;padding-block:22px;font-size:14px}foote
 <section id="vt" hidden><h2 class="big">Deu temporades, de cop</h2><p>Només es veuen les temporades fins on has dit que has arribat.</p><div class="te" id="te"></div></section>
 <section id="vj" hidden><h2 class="big">Qui s’ha embolicat amb qui?</h2><p id="sc"></p><div id="game" aria-live="polite"></div></section>
 </main>
-<footer><div class="w"><p>Guia no oficial, feta per a fans i sense relació amb 3Cat. Surt de sinopsis, notícies i repartiments, no de veure tots els capítols: les temporades de cada parella són aproximades i hi pot haver errors.</p><p><a class="out" href="https://www.3cat.cat/3cat/com-si-fos-ahir/" target="_blank" rel="noopener">Web oficial de la sèrie a 3Cat ↗</a></p></div></footer>
+<style>.fo{border-top:1px solid #ffffff33;margin-top:14px;padding-top:12px}.fo h2{font-size:20px}.fo div{display:flex;flex-wrap:wrap;gap:0 22px}</style>
+<footer><div class="w"><p>Guia no oficial, feta per a fans i sense relació amb 3Cat. Surt de sinopsis, notícies i repartiments, no de veure tots els capítols: les temporades de cada parella són aproximades i hi pot haver errors.</p><p><a class="out" href="https://www.3cat.cat/3cat/com-si-fos-ahir/" target="_blank" rel="noopener">Web oficial de la sèrie a 3Cat ↗</a></p><section class="fo" id="fonts"><h2>Fonts i més informació</h2><p>La majoria de relacions estan contrastades amb les sinopsis de cada capítol. Falten les de bona part de la T2 i del final de la T3.</p><div><a class="out" href="https://www.3cat.cat/3cat/com-si-fos-ahir/capitols/" target="_blank" rel="noopener">Capítols i sinopsis a 3Cat ↗</a><a class="out" href="https://www.3cat.cat/3cat/com-si-fos-ahir/clips/" target="_blank" rel="noopener">Clips a 3Cat ↗</a><a class="out" href="https://www.3cat.cat/3cat/com-si-fos-ahir/mes-info/" target="_blank" rel="noopener">Més informació a 3Cat ↗</a><a class="out" href="https://www.3cat.cat/3catinfo/com-si-fos-ahir/" target="_blank" rel="noopener">Notícies a 3CatInfo ↗</a><a class="out" href="https://ca.wikipedia.org/wiki/Com_si_fos_ahir" target="_blank" rel="noopener">Viquipèdia ↗</a><a class="out" href="https://thetvdb.com/series/334245-show/allseasons/official" target="_blank" rel="noopener">TheTVDB, capítol a capítol ↗</a><a class="out" href="https://elmon.cat/tag/com-si-fos-ahir/" target="_blank" rel="noopener">El Món ↗</a><a class="out" href="https://elmondelatele.cat/tag/com-si-fos-ahir" target="_blank" rel="noopener">El Món de la Tele ↗</a><a class="out" href="https://www.imdb.com/title/tt7331764/" target="_blank" rel="noopener">IMDb ↗</a></div></section></div></footer>
 <script>
 {
 // id: [nom, primera temporada, grup, qui és]
 const P={
 andreu:["Andreu",1,"c","Infermer. De la colla de l’institut Reina Sibil·la."],gemma:["Gemma",1,"c","Consultora i, més endavant, sòcia de la Barnateca. De la colla."],marta:["Marta",1,"c","Executiva i després mestressa del Billar Burger. De la colla."],miquel:["Miquel",1,"c","Consultor. De la colla."],silvia:["Sílvia",1,"c","Porta una botiga amb l’Ivan. De la colla."],jordi:["Jordi",1,"c","De la colla. Xicot de la Sílvia des de l’institut."],eva:["Eva",1,"c","Dissenyadora i, més tard, treballadora del gimnàs. De la colla."],quim:["Quim",1,"c","El buscavides de la colla, sempre amb un negoci entre mans."],
 noe:["Noe",1,"f","Comença com a secretària del Miquel i acaba de consultora."],cati:["Cati",1,"f","Dona del Quim i mare del Marc."],litus:["Litus",1,"f","Germà de la Marta i cosí del Quim."],ivan:["Ivan",2,"f","Millor amic i soci de la Sílvia."],toni:["Toni",5,"f","Professor d’autoescola."],
-manel:["Manel",1,"j","Fill adoptat de l’Andreu i la Gemma."],carla:["Carla",2,"j","Parella del Manel."],eric:["Èric",1,"j","Fill de la Noe i el David, la seva exparella."],guillem:["Guillem",2,"j","Fill de la Noe i el Miquel."],nico:["Nico",6,"j","Fill del Manel i la Carla."],patri:["Patri",4,"j","Arriba a la sèrie buscant els seus orígens."],marc:["Marc",1,"j","Fill del Quim i la Cati."],anna:["Anna",1,"j","Filla de la Sílvia i el Jordi. Treballa en moda."],eloi:["Eloi",1,"j","Fill de la Sílvia i el Jordi."],ismael:["Ismael",1,"j","Fill del Litus."],julia:["Júlia",1,"j","Filla de l’Eva."],marcel:["Marcel",6,"j","Criat per l’Agustí."],naiara:["Naiara",5,"j","Filla del Toni. Es fa mossa d’esquadra."],tpetit:["Toni petit",5,"j","Fill del Toni."],valeri:["Valeri",6,"j","Fill del Carles."],lena:["Lena",10,"j","Filla de la Marga, amb una doble vida."],zoe:["Zoe",9,"j","Germana del Liam."],joel:["Joel",7,"j","L’adolescent que acullen la Marta i el Salva."],adria:["Adrià",4,"j","Fill de la Cristina i el Quique."],virginia:["Virgínia",7,"j","Apareix buscant la família del Quim."],
+manel:["Manel",1,"j","Fill adoptat de l’Andreu i la Gemma."],carla:["Carla",2,"j","Parella del Manel."],eric:["Èric",1,"j","Fill de la Noe i el David, la seva exparella."],guillem:["Guillem",2,"j","Fill de la Noe i el Miquel."],nico:["Nico",6,"j","Fill del Manel i la Carla."],patri:["Patri",4,"j","Arriba a la sèrie buscant els seus orígens."],marc:["Marc",1,"j","Fill del Quim i la Cati."],anna:["Anna",1,"j","Filla de la Sílvia i el Jordi. Treballa en moda."],eloi:["Eloi",1,"j","Fill de la Sílvia i el Jordi."],ismael:["Ismael",1,"j","Fill del Litus."],julia:["Júlia",1,"j","Filla de l’Eva."],marcel:["Marcel",6,"j","Criat per l’Agustí."],naiara:["Naiara",5,"j","Filla del Toni. Es fa mossa d’esquadra."],tpetit:["Toni petit",5,"j","Fill del Toni."],valeri:["Valeri",6,"j","Fill de la Lídia i el Carles."],lena:["Lena",10,"j","Filla de la Marga, amb una doble vida."],zoe:["Zoe",9,"j","Germana del Liam."],joel:["Joel",7,"j","L’adolescent que acullen la Marta i el Salva."],adria:["Adrià",4,"j","Fill de la Cristina i el Quique."],virginia:["Virgínia",7,"j","Apareix buscant la família del Quim."],
 ferran:["Ferran",1,"f","La seva mort, abans del primer capítol, retroba la colla."],vicenc:["Vicenç",1,"f","Pare del Ferran i l’Andreu."],joana:["Joana",1,"f","Mare del Ferran i l’Andreu. Enginyera jubilada."],helena:["Helena",1,"f","Vídua del Ferran."],paz:["Paz",2,"a","Parella de la Joana."],irene:["Irene",3,"a","Nou amor del Vicenç."],
-agusti:["Agustí",6,"f","Vidu i gran amic del Quim. Va criar el Marcel."],xesca:["Xesca",3,"a","La tercera en discòrdia entre el Quim i la Cati."],gina:["Gina",4,"f","Tieta del Valeri. Amiga de la Marta i de l’Eva."],lidia:["Lídia",8,"f","Cosina de la Gina."],carles:["Carles",9,"f","Pare del Valeri."],marga:["Marga",10,"r","Empresària. Mare de la Lena."],celia:["Cèlia",3,"f","Treballa a la consultoria."],quique:["Quique",4,"f","Professor de l’institut."],cristina:["Cristina",4,"f","Exdona del Quique."],bruno:["Bruno",2,"a","Consultor."],
+agusti:["Agustí",6,"f","Vidu i gran amic del Quim. Va criar el Marcel."],xesca:["Xesca",3,"a","La tercera en discòrdia entre el Quim i la Cati."],gina:["Gina",4,"f","Tieta del Valeri. Amiga de la Marta i de l’Eva."],lidia:["Lídia",8,"f","Cosina de la Gina i mare del Valeri."],carles:["Carles",9,"f","Pare del Valeri."],marga:["Marga",10,"r","Empresària. Mare de la Lena."],celia:["Cèlia",3,"f","Treballa a la consultoria."],quique:["Quique",4,"f","Professor de l’institut."],cristina:["Cristina",4,"f","Exdona del Quique."],maite:["Maite",6,"a","Relació de l’Andreu."],feli:["Feli",7,"a","Relació de l’Andreu, amb problemes amb la justícia."],gabriel:["Gabriel",3,"a","Parella de l’Ivan i germà de l’Hèctor."],bruno:["Bruno",2,"a","Consultor."],
 pili:["Pili",2,"a","Infermera."],marina:["Marina",2,"a","Una dona casada."],raquel:["Raquel",9,"a","Parella de l’Andreu."],neus:["Neus",8,"a","Germana del Francesc."],cesc:["Cesc",1,"a","Company de feina."],eudald:["Eudald",3,"a","Parella de la Gemma, molt gelós."],eugeni:["Eugeni",8,"a","Hoteler amb massa fronts oberts."],fede:["Fede",10,"a","S’acaba de separar de la Cinta. Sembla encantador, però amaga alguna cosa."],cinta:["Cinta",10,"a","Ex del Fede, amb qui té dues filles. S’acaben de separar."],
-edu:["Edu",3,"a","Youtuber i soci del Billar Burger."],enric:["Enric",3,"a","Mosso d’esquadra."],salva:["Salva",6,"a","Advocat."],jon:["Jon",9,"a","Bibliotecari del barri. Parella de la Marta."],esteve:["Esteve",8,"r","Pare del Joel, violent."],laia:["Laia",1,"a","Candidata a la consultoria."],vero:["Vero",1,"a","Amiga de la Noe."],empar:["Empar",9,"a","Companya de la consultoria."],aitor:["Aitor",7,"a","Relació de la Noe durant la separació."],david:["David",1,"a","Ex de la Noe i pare de l’Èric."],claudia:["Clàudia",2,"a","Un amor del passat del Miquel. Mare del Joan."],mateu:["Mateu",2,"r","Parella de la Marta amb una vida amagada."],josep:["Josep",9,"a","Parella de l’Eva i pare de l’Oliver."],lluc:["Lluc",7,"a","Cosí de la Gina."],ona:["Ona",9,"a","Una dona del passat del Francesc."],flavia:["Flàvia",6,"a","Relació del Jordi."],bibi:["Bibi",6,"a","Relació del Jordi, molt indecisa."],bet:["Bet",7,"f","Mare de la Naiara i el Toni petit. Els va deixar de petits."],maurici:["Maurici",10,"a","Company de feina de la Noe."],
-roc:["Roc",5,"r","Entrenador personal."],emili:["Emili",6,"r","Dentista."],francesc:["Francesc",7,"a","Germà de la Neus."],miqui:["Miqui",8,"a","Cunyat del Francesc."],sam:["Sam",10,"j","Company d’universitat de la Sílvia."],xavier:["Xavier",10,"a","Pare del Sam."],gloria:["Glòria",3,"a","Dissenyadora de moda."],janina:["Janina",9,"a","L’últim amor del Jordi."],
-pep:["Pep",1,"a","Treballador d’Adalisa."],santi:["Santi",3,"a","Parella de l’Eva."],martina:["Martina",5,"a","La primera dona de qui s’enamora l’Eva."],ernest:["Ernest",6,"a","Poeta."],lluis:["Lluís",8,"r","Un pacient que s’obsessiona amb l’Eva."],oliver:["Oliver",9,"a","Del gimnàs. Fill del Josep."],nicola:["Nicola",6,"a","Aventura de la Cati."],salvatore:["Salvatore",8,"a","Marit napolità de la Cati."],
+edu:["Edu",3,"a","Youtuber i soci del Billar Burger."],enric:["Enric",3,"a","Mosso d’esquadra."],salva:["Salva",6,"a","Advocat."],jon:["Jon",9,"a","Bibliotecari del barri. Parella de la Marta."],esteve:["Esteve",8,"r","Pare del Joel, violent."],laia:["Laia",1,"a","Ex del Blai."],vero:["Vero",1,"a","Amiga de la Noe."],empar:["Empar",9,"a","Companya de la consultoria."],aitor:["Aitor",7,"a","Relació de la Noe durant la separació."],david:["David",1,"a","Ex de la Noe i pare de l’Èric."],claudia:["Clàudia",2,"a","Un amor del passat del Miquel. Mare del Joan."],mateu:["Mateu",2,"r","Parella de la Marta amb una vida amagada."],josep:["Josep",9,"a","Parella de l’Eva i pare de l’Oliver."],lluc:["Lluc",7,"a","Cosí de la Gina."],ona:["Ona",9,"a","L’expromesa del Francesc."],flavia:["Flàvia",6,"a","Relació del Jordi."],bibi:["Bibi",6,"a","Relació del Jordi, molt indecisa."],bet:["Bet",7,"f","Mare de la Naiara i el Toni petit. Els va deixar de petits."],maurici:["Maurici",10,"a","Company de feina de la Noe."],
+roc:["Roc",5,"r","Entrenador personal."],emili:["Emili",6,"r","Dentista."],francesc:["Francesc",7,"a","Germà de la Neus."],miqui:["Miqui",8,"a","Cunyat del Francesc."],sam:["Sam",10,"j","Company d’universitat de la Sílvia."],xavier:["Xavier",10,"a","Pare del Sam."],gloria:["Glòria",3,"a","Dissenyadora de moda."],janina:["Janina",9,"a","Promesa del Carles i, després, amor del Jordi."],
+pep:["Pep",1,"a","Treballador d’Adalisa."],santi:["Santi",3,"a","Parella de l’Eva."],martina:["Martina",5,"a","La primera dona de qui s’enamora l’Eva."],ernest:["Ernest",6,"a","Poeta."],lluis:["Lluís",8,"r","Un pacient que s’obsessiona amb l’Eva."],oliver:["Oliver",9,"a","Del gimnàs. Fill del Josep."],nicola:["Nicola",6,"a","Fill del Salvatore. Aventura de la Cati."],salvatore:["Salvatore",8,"a","Napolità, pare del Nicola. Encara casat amb la Rosa."],
 clara:["Clara",3,"a","Parella del Litus."],ainhoa:["Ainhoa",7,"r","Arriba amb una identitat falsa."],alfred:["Alfred",10,"f","Busca un germà."],rai:["Rai",5,"a","Parella de l’Ivan."],ricky:["Ricky",7,"a","Es casa amb l’Ivan."],kilian:["Kilian",9,"a","Amor de l’Ivan."],diana:["Diana",8,"r","Va fer de mare de l’Ivan fins que va desaparèixer."],hector:["Hèctor",4,"j","L’Ivan n’és el tutor legal."],
 itziar:["Itziar",8,"f","Cuinera de la Barnateca."],foix:["Foix",9,"a","Un component de caos."],cloe:["Cloe",9,"r","Exparella de la Foix."],iker:["Iker",10,"r","Cuiner de la Barnateca."],sabina:["Sabina",10,"r","Escriptora."],hugo:["Hugo",8,"r","Agressor del Toni petit."],liam:["Liam",9,"r","Germà de la Zoe."],karim:["Karim",8,"a","Parella de la Naiara."],bernat:["Bernat",8,"r","Parella tòxica de la Patri."],korinna:["Korinna",8,"a","Relació del Marcel."],juli:["Juli",4,"a","Xicot de l’Anna."],etna:["Etna",7,"a","Relació del Marc."]};
 // a, b, tipus (l amor, f família, a amistat, k conflicte), temporada, text
@@ -147,7 +148,7 @@ cati agusti l 7 Amants pocs mesos després de la mort del Quim.
 marta mateu l 2 Planegen casar-se, fins que es descobreix que té una altra família.
 andreu mateu k 2 L’apunyala.
 silvia ona k 9 L’enxampa amb el Francesc.
-francesc ona l 9 Una infidelitat a la Sílvia.
+francesc ona l 9 La seva expromesa. Una infidelitat a la Sílvia.
 jordi flavia l 6 Una relació breu.
 jordi bibi l 6 Comença quan ella encara té parella.
 jordi miquel a 9 Tots dos provoquen l’accident que fereix la Gina.
@@ -160,13 +161,15 @@ bet tpetit f 7 Mare i fill.
 ainhoa tpetit k 7 Es fa passar per la seva mare.
 ainhoa naiara k 7 Es fa passar per la seva mare.
 ainhoa ismael k 7 L’arriba a agredir.
-andreu cristina l 7 Queden unes quantes vegades, sense compromís.
+andreu cristina l 7 Ella se n’enamora, però ell pensa en la Pili.
+andreu maite l 6 Una relació amb alts i baixos.
+andreu feli l 7 Parella mentre ella està pendent d’un judici.
 irene eudald f 3 Mare i fill.
 andreu gemma l 1 Van estar casats i van adoptar el Manel. A la T1 ho tornen a provar, sense èxit.
 andreu marta l 1 Una aventura que no va arribar a res seriós.
 andreu eva l 1 Ella sempre n’havia estat enamorada. Avui són íntims amics.
 andreu marina l 2 Una relació amb una dona casada.
-andreu pili l 2 Anys d’anades i tornades, amb infidelitats de tots dos i un embaràs perdut.
+andreu pili l 2 Anys d’anades i tornades, infidelitats i un embaràs perdut. Es retroben a la T7.
 andreu raquel l 9 Són parella mentre ell porta una doble vida.
 andreu neus l 9 Una relació clandestina que acaba en reconciliació.
 raquel neus k 10 La Raquel descobreix que l’Andreu estava amb totes dues.
@@ -199,7 +202,7 @@ marta miquel l 1 Van ser xicots de joves.
 marta edu l 3 Socis, joc i alguna cosa més.
 marta enric l 3 Relació amb un mosso que acaba en ruptura.
 marta agusti l 6 Una cita que no acaba bé.
-marta salva l 6 Formen una família acollint el Joel. Se separen a la T9.
+marta salva l 6 Formen una família acollint el Joel. Ella el deixa a la T9, després de l’abús d’ell amb l’Aina.
 marta jon l 9 Es coneixen a la T9 i són parella.
 marta joel f 7 L’acull a casa.
 marta esteve k 8 Ell la segresta fins que els Mossos el detenen.
@@ -210,7 +213,8 @@ joel esteve k 8 Fill i pare maltractador.
 miquel noe l 1 La parella més duradora i la que més crisis acumula: es divorcien a la T7 i tornen. Ara, en pausa.
 miquel laia l 1 Un viatge a Madrid que li surt car.
 miquel vero l 7 L’amiga de la Noe. S’emboliquen durant la separació.
-miquel empar l 10 Ella en sent alguna cosa i ho dissimula.
+miquel empar l 10 Un petó i uns sentiments que ella intenta amagar.
+empar eugeni l 9 Una atracció que no pot evitar.
 miquel carles a 10 Treballen junts.
 noe aitor l 7 Viuen junts durant la separació.
 noe david l 1 Exparelles i pares de l’Èric. A la T5 ho tornen a provar.
@@ -218,7 +222,7 @@ noe maurici a 10 Company de feina que desperta la gelosia del Miquel.
 miquel maurici k 10 Gelosia pura.
 silvia jordi l 1 Junts des de l’institut, dos fills i un divorci.
 silvia toni l 5 S’acaba quan descobreix que ell i la Gemma continuen.
-silvia roc l 5 Relació amb un home violent.
+silvia roc l 5 El seu entrenador, un home violent.
 silvia emili k 6 Surten junts. Després es descobreix que és ell qui l’havia violat, i acaba detingut.
 silvia francesc l 7 Anys junts i un casament anul·lat.
 silvia miqui l 8 Una aventura que comença per internet, amb el marit de la cunyada.
@@ -235,16 +239,17 @@ francesc miqui f 8 Cunyats.
 francesc toni a 8 Guarda el secret de l’agressió al Hugo.
 jordi anna f 1 Pare i filla.
 jordi eloi f 1 Pare i fill.
-jordi gina l 4 Anades i tornades fins a la ruptura de la T8.
+jordi gina l 4 Primer ho fingeixen, després s’enamoren. Trenquen i tornen més d’un cop, fins a la T9.
 jordi gloria l 3 Una relació de la T3.
-jordi janina l 9 Se’n van junts a la República Dominicana.
+jordi janina l 9 Ella ha de marxar i ell ho deixa tot per anar-se’n amb ella a la República Dominicana.
 jordi quim k 1 Es queda un bitllet de loteria.
 anna juli l 4 L’acompanya durant la seva malaltia mental.
-eva litus l 2 Conviuen, els desnonen i trenquen a la T6.
+eva litus l 1 Van i venen des de la T1. Es barallen pel pis a la T4, tornen a la T5 i trenquen a la T6.
 eva pep l 1 Parella dels primers temps.
 eva santi l 3 Parella fins que torna el Litus.
 eva martina l 5 L’Eva s’enamora d’una dona.
-eva ernest l 6 El poeta pel qual deixa el Litus.
+eva ernest l 6 El poeta amb qui enganya el Litus.
+eva salva l 7 Una relació breu mentre lluiten junts contra una empresa.
 eva lluis k 8 No accepta que ella se’n vulgui allunyar.
 eva oliver l 9 Una aventura d’amagat amb el fill de la seva parella.
 eva julia f 1 Mare i filla.
@@ -259,9 +264,10 @@ quim litus f 1 Cosins.
 quim agusti a 6 Amics com germans. Es fan una prova d’ADN per saber si ho són, i no ho són.
 quim virginia f 7 Pare i filla. No s’arriben a tractar en vida d’ell.
 cati nicola l 6 La infidelitat que el Quim descobreix.
-cati salvatore l 8 Es casen i es divorcien.
+cati salvatore l 8 Ell es divorcia de la Rosa per ella, però se’n torna a Nàpols.
+salvatore nicola f 8 Pare i fill.
 cati virginia k 7 L’enganya quan arriba.
-marc naiara l 5 S’agraden, però mai volen el mateix alhora.
+marc naiara l 5 Ell n’està enamoradíssim, però ella no vol res fix.
 marc etna l 7 Un estiu a Ginebra i una ruptura.
 marc marcel f 6 Germans per part de pare: ho descobreixen de grans.
 agusti marcel f 6 El va criar com a fill, tot i que el pare biològic és el Quim.
@@ -274,7 +280,10 @@ litus clara l 3 La relació no sobreviu a les acusacions de l’Ismael.
 ismael clara k 3 La culpa d’uns blaus que s’havia fet ell.
 litus ainhoa l 7 Una relació manipuladora que l’allunya dels amics.
 litus alfred f 10 Germans de mare: el Litus va ser un nen robat.
-ivan rai l 5 L’enganya amb un altre.
+ivan rai l 5 Li amaga que és casat amb un altre.
+ivan gabriel l 3 Parella. La seva mort el marca durant anys.
+gabriel hector f 4 Germans.
+ivan valeri l 6 Van ser parella un temps.
 ivan ricky l 7 Es casen.
 ivan kilian l 9 Se’n van a viure a les Canàries.
 ivan diana f 8 Madrastra que reapareix fingint el seu funeral.
@@ -288,7 +297,7 @@ naiara karim l 8 Amor amb gelosia i secrets.
 naiara liam k 9 Sap com ha mort i ha de decidir si calla.
 tpetit zoe l 9 Parella marcada pel germà d’ella.
 tpetit liam k 9 El Liam cau per un barranc mentre forcegen.
-tpetit patri l 6 S’acosten després d’una cita a cegues.
+tpetit patri l 6 Parella durant un temps.
 zoe liam k 9 El denuncia, tot i ser germans.
 manel carla l 2 Infidelitat, distància, un fill i una guerra per la custòdia.
 manel nico f 6 Pare i fill. L’amaga perquè la Carla cregui que l’ha perdut.
@@ -297,15 +306,21 @@ manel patri f 4 Germans biològics.
 patri bernat l 8 Una relació violenta de la qual aconsegueix sortir.
 celia quique l 4 Parella des de la T4, amb crisis.
 quique cristina l 4 Matrimoni que es trenca per una infidelitat.
-cristina bruno l 4 Amants; després anul·len el casament.
+cristina bruno l 4 Amants. Ell anul·la el casament quan llegeix un missatge d’ella sobre el Quique.
+celia bruno l 4 Parella, fins que ell l’enganya amb la Cristina.
 quique adria f 4 Pare i fill.
 cristina adria f 4 Mare i fill.
 cristina eugeni l 8 Hi estava promesa fins que veu la llista.
 celia eugeni l 8 Una infidelitat al Quique.
 celia sabina k 10 Fa servir un secret seu per a una novel·la.
+gina santi l 5 Una cita que surt bé i que es converteix en relació.
+silvia litus l 1 Una atracció que pesa en la ruptura amb el Jordi.
 gina lidia f 8 Cosines, enfrontades per una herència.
-lidia carles l 9 Es casen.
-carles valeri f 8 Pare i fill.
+lidia carles l 9 Són en ple divorci i ell s’ha de casar amb una altra, però acaben tornant.
+carles valeri f 9 Pare i fill.
+lidia valeri f 8 Mare i fill.
+gina carles l 9 Un embolic d’amagat de la Lídia. El Valeri els enxampa.
+carles janina l 9 S’havien de casar, fins que ell torna amb la Lídia.
 gina valeri f 6 Tieta i nebot.
 carles marga k 10 La cap que el vol fer fora.
 lidia marga k 10 La Marga els fa xantatge.
@@ -322,18 +337,18 @@ gemma:[[2,"Es fa sòcia del Miquel."],[4,"Mor l’Eudald i li queda pànic a con
 marta:[[1,"Perd la mare, la Pilar, i el Litus li ho amaga."],[3,"Munta el Billar Burger."],[5,"L’Adam la denuncia i perd el Burger."],[8,"L’Esteve la segresta."],[10,"Per Nadal accepta la nova família del Litus."]],
 miquel:[[2,"Retroba la Clàudia a l’autobús i s’hi embolica."],[3,"Descobreix que una clienta blanqueja diners."],[5,"Es revela que va anar amb una prostituta."],[6,"Cau en l’estafa d’un fals segrest."],[10,"Reuneix la colla per Nadal, amb la Noe a l’Índia."]],
 noe:[[4,"Mor el seu pare, el Paco, i en culpa el Miquel."],[5,"S’enganxa als tranquil·litzants."],[6,"La seva neboda Arlet pateix anorèxia."],[10,"L’ascendeixen i se’n va a l’Índia per feina."]],
-silvia:[[2,"Obre botiga amb l’Ivan."],[4,"El Simon i l’Eulàlia els estafen."],[6,"Pateix una violació. Acusa per error el Litus; l’agressor era l’Emili."],[9,"Supera un càncer i anul·la el casament."],[10,"Comença a estudiar a la universitat."]],
+silvia:[[1,"S’enamora del Litus i se separa del Jordi."],[2,"Obre botiga amb l’Ivan."],[4,"El Simon i l’Eulàlia els estafen."],[6,"Pateix una violació. Acusa per error el Litus; l’agressor era l’Emili."],[9,"Supera un càncer i anul·la el casament."],[10,"Comença a estudiar a la universitat."]],
 jordi:[[1,"Se’n va de casa la Sílvia i el matrimoni s’acaba."],[5,"Es fa passar per gai davant del Montero."],[9,"Ell i el Miquel provoquen l’accident que fereix la Gina. Traspassa la botiga i marxa."]],
-eva:[[2,"Denuncia el professor Valentí per assetjament."],[4,"La desnonen."],[6,"Es posa malalta en un assaig clínic."],[10,"Acompanya l’Agustí fins al final."]],
-quim:[[1,"Deutes, mentides i una ruptura amb la Cati."],[5,"Li posen una multa de 40.000 €."],[6,"Descobreix que és el pare biològic del Marcel. Mor al final de la temporada."],[10,"Reapareix per acompanyar l’Agustí."]],
-cati:[[1,"Deixa el Quim."],[5,"Hereta la mansió de la seva mare, l’Amàlia."],[8,"Es divorcia del Salvatore."]],
+eva:[[2,"Denuncia el professor Valentí per assetjament."],[4,"Trenca amb el Litus i es barallen pel pis."],[6,"Es posa malalta en un assaig clínic."],[10,"Acompanya l’Agustí fins al final."]],
+quim:[[1,"Deutes, mentides i una ruptura amb la Cati."],[5,"Una productora li reclama 40.000 €."],[6,"Descobreix que és el pare biològic del Marcel. Mor al final de la temporada."],[10,"Reapareix per acompanyar l’Agustí."]],
+cati:[[1,"Deixa el Quim."],[5,"La seva mare la deshereta i deixa la mansió al Marc."],[8,"El Salvatore se’n torna a Nàpols sense ella."]],
 litus:[[1,"Amaga la mort de la mare."],[6,"Alcoholisme, ingrés i una acusació falsa."],[7,"Mor l’Ainhoa."],[10,"Descobreix que es deia Eusebi."]],
 ivan:[[4,"Es fa càrrec de l’Hèctor."],[6,"Deixa enrere el chemsex."],[9,"Un ensurt de salut li fa canviar de vida."]],
 toni:[[8,"Confessa l’agressió al Hugo i s’entrega."]],
 manel:[[4,"Busca la mare biològica i troba la Patri."],[6,"Dubta entre els Estats Units i el seu fill."],[9,"Amaga el Nico el dia de l’apagada."]],
-marc:[[3,"Ven marihuana amb el Kevin."],[5,"S’instal·la a la mansió de la família."]],
+marc:[[3,"Ven marihuana amb el Kevin."],[5,"Hereta la mansió de l’àvia i paga el deute dels pares."]],
 naiara:[[7,"Descobreix que la seva mare és morta."],[6,"Se’n va a Berlín després d’un càncer."],[8,"Cau a la xarxa del Ferni, un traficant."]],
-tpetit:[[5,"Passa pel seminari."],[7,"Busca la mare i topa amb una impostora."],[8,"Sobreviu a un apunyalament."],[9,"Mor el Liam mentre es barallen."]],
+tpetit:[[5,"Vol entrar al seminari."],[7,"Busca la mare i topa amb una impostora."],[8,"Sobreviu a un apunyalament."],[9,"Mor el Liam mentre es barallen."]],
 agusti:[[10,"Té un tumor cerebral. Mor la nit de Nadal envoltat dels seus."]],
 marcel:[[6,"Descobreix que el seu pare biològic és el Quim."],[10,"Perd l’Agustí, el pare que el va criar."]],
 itziar:[[9,"Es planteja ser mare."],[10,"Algú li entra al pis i la Foix no se la creu."]],
@@ -342,18 +357,18 @@ joana:[[7,"La medicació li provoca paranoies."]],
 quique:[[9,"L’Hugh diu que és el pare de l’Adrià."]],
 gina:[[8,"L’Àlvar l’estafa i es baralla per l’herència de la tieta Matilde."],[9,"Rep un tret."]],
 lena:[[10,"Entra a l’empresa familiar i la mare la fa fora de casa."]]};
-const D={ferran:1,irene:3,eudald:4,quim:6,virginia:7,bet:7,ainhoa:7,liam:9,agusti:10};
+const D={ferran:1,irene:3,eudald:4,gabriel:4,quim:6,virginia:7,bet:7,ainhoa:7,liam:9,agusti:10};
 const N={andreu:"Torna amb la Neus per Nadal.",gemma:"A punt de marxar amb el Fede, sense saber què amaga.",marta:"Amb el Jon, i acceptant l’Alfred a la família.",miquel:"En pausa amb la Noe.",noe:"A l’Índia, per feina.",silvia:"A la universitat, començant de nou.",jordi:"A la República Dominicana amb la Janina.",eva:"S’acomiada de l’Agustí.",litus:"Aprenent a ser l’Eusebi.",ivan:"A les Canàries amb el Kilian.",carla:"A Buenos Aires amb el Nico.",tpetit:"Carrega amb la mort del Liam.",naiara:"Carrega amb el secret del seu germà.",lena:"Torna amb el Valeri.",valeri:"Torna amb la Lena.",marga:"A Nova York, sense la filla."};
 const T=[
 ["2017-18","L’Andreu passa per la Gemma, l’Eva i la Marta. El Miquel i la Noe comencen i tots dos són infidels. El Jordi i la Sílvia se separen.","El Vicenç s’embolica amb l’Helena, la vídua del seu fill. L’Andreu descobreix que el Manel anava al cotxe de l’accident. El Litus amaga la mort de la mare.","La Marta fa la guerra als companys d’Adalisa. El Quim acumula deutes i la Cati el deixa.","El Vicenç i l’Helena se’n van a Mèxic amb els nens."],
-["2018-19","L’Andreu dubta entre la Pili i la Marina. La Marta vol casar-se amb el Mateu, que té una altra família. L’Eva i el Litus se separen un temps.","El Miquel retroba la Clàudia i enganya la Noe amb ella. La Joana refà la vida amb la Paz.","La Gemma i el Miquel es fan socis. La Sílvia obre botiga amb l’Ivan. L’Eva denuncia el professor Valentí.","Negocis, pisos i parelles: tothom comença de zero."],
+["2018-19","L’Andreu dubta entre la Pili i la Marina. La Marta vol casar-se amb el Mateu, que té una altra família. L’Eva i el Litus van i venen.","El Miquel retroba la Clàudia i enganya la Noe amb ella. La Joana refà la vida amb la Paz.","La Gemma i el Miquel es fan socis. La Sílvia obre botiga amb l’Ivan. L’Eva denuncia el professor Valentí.","Negocis, pisos i parelles: tothom comença de zero."],
 ["2019-20","El Quim, la Cati i la Xesca proven de ser tres. La Gemma deixa el Gorka per l’Eudald, que la controla.","L’Andreu descobreix que té el VIH. L’Ismael culpa la Clara d’uns blaus que s’ha fet ell. Mor la Irene.","Una clienta del Miquel blanqueja diners. La Marta munta el Billar Burger. El Marc ven marihuana.","El VIH de l’Andreu i la gelosia de l’Eudald."],
-["2020-21","El trio es trenca. La Cristina enganya el Quique amb el Bruno.","Neix la Ginesta, filla del Quim i la Xesca. El Manel troba la seva germana Patri. L’Andreu i la Pili perden l’embaràs.","Desnonen l’Eva i el Litus. El Simon i l’Eulàlia estafen la Sílvia i l’Ivan. Mor l’Eudald.","La Noe culpa el Miquel de la mort del seu pare."],
-["2021-22","La Noe deixa el Miquel per haver anat amb una prostituta, i després tornen. El Toni surt amb la Sílvia i amb la Gemma. L’Eva s’enamora de la Martina.","L’Andreu i la Pili se separen i xoquen per un embrió. La Cati hereta una mansió.","La Noe s’enganxa als tranquil·litzants. L’Adam denuncia la Marta, que perd el Burger.","La Sílvia reenvia a la colla un missatge privat de la Gemma."],
+["2020-21","El trio es trenca. La Cristina enganya el Quique amb el Bruno.","Neix la Ginesta, filla del Quim i la Xesca. El Manel troba la seva germana Patri. L’Andreu i la Pili perden l’embaràs.","L’Eva i el Litus trenquen i es barallen pel pis. El Simon i l’Eulàlia estafen la Sílvia i l’Ivan. Mor l’Eudald.","La Noe culpa el Miquel de la mort del seu pare."],
+["2021-22","La Noe deixa el Miquel per haver anat amb una prostituta, i després tornen. El Toni surt amb la Sílvia i amb la Gemma. L’Eva s’enamora de la Martina.","L’Andreu i la Pili se separen i xoquen per un embrió. La mare de la Cati la deshereta i deixa la mansió al Marc.","La Noe s’enganxa als tranquil·litzants. L’Adam denuncia la Marta, que perd el Burger.","La Sílvia reenvia a la colla un missatge privat de la Gemma."],
 ["2022-23","L’Eva deixa el Litus per l’Ernest. La Cati enganya el Quim amb el Nicola.","Violen la Sílvia: acusa el Litus per error, i l’agressor és l’Emili. El Quim descobreix que és el pare biològic del Marcel. Neix el Nico.","La Gemma es veu implicada en la mort del Joan Vidal. L’Anaïs acusa el Miquel i es retracta. El Litus ingressa per alcoholisme.","Mor el Quim."],
 ["2023-24","El Miquel i la Noe es divorcien: ell és amb la Vero i ella viu amb l’Aitor. La Cati i l’Agustí són amants. L’Ivan es casa amb el Ricky.","Apareix la Virgínia, una altra filla del Quim, i mor. L’Ainhoa es fa passar per la mare del Toni petit i la Naiara. La Marta i el Salva acullen el Joel.","Acusen d’abusos el Maties, antic conserge de l’institut. La Feli té problemes amb la justícia per fentanil.","Mor l’Ainhoa. El Miquel i la Noe tornen."],
 ["2024-25","L’Eugeni s’embolica amb la Gemma, la Cristina i la Cèlia. El Jordi i la Gina trenquen.","L’herència de la Matilde enfronta la Gina i la Lídia. La Diana fingeix el seu funeral.","El Hugo apunyala el Toni petit i el Toni es venja. La Naiara i el Joel cauen a la xarxa del Ferni.","L’Esteve segresta la Marta. El Toni s’entrega i perd la Gemma."],
-["2025-26","El Francesc enganya la Sílvia amb l’Ona. La Marta deixa el Salva i coneix el Jon. La Lídia i el Carles es casen.","El Manel amaga el Nico per culpar la Carla. L’Hugh diu que és el pare de l’Adrià.","La Sílvia supera un càncer. L’Aina denuncia el Salva. La Gina queda ferida per culpa del Miquel i el Jordi.","Mor el Liam. Marxen la Carla, el Jordi i l’Ivan."],
+["2025-26","El Francesc enganya la Sílvia amb l’Ona. La Marta deixa el Salva i coneix el Jon. La Lídia i el Carles tornen quan ell s’anava a casar amb una altra.","El Manel amaga el Nico per culpar la Carla. L’Hugh diu que és el pare de l’Adrià.","La Sílvia supera un càncer. El Salva abusa de l’Aina i n’ha d’assumir les conseqüències. La Gina queda ferida per culpa del Miquel i el Jordi.","Mor el Liam. Marxen la Carla, el Jordi i l’Ivan."],
 ["2026","L’Andreu porta una doble vida. La Gemma comença d’amagat amb el Fede, acabat de separar de la Cinta. L’Itziar i la Foix es casen.","El Litus descobreix que va ser un nen robat. La Sabina fa servir un secret de la Cèlia en una novel·la.","Algú assetja l’Itziar: sospita de l’Iker, però és la Cloe. La Marga fa xantatge a la Lídia i el Carles.","Mor l’Agustí. I el Fede fotografia la Gemma adormida."]];
 // títol, temporades, temporada en què ja se sap tot, què, a qui, ids
 const B=[
@@ -369,8 +384,8 @@ const B=[
 ["El nen amagat","T9",9,"El dia de l’apagada, el Manel amaga el Nico perquè la Carla se senti mala mare. L’Andreu i la Gemma ho callen durant mesos.","La Carla se’n va amb el Nico i els avis el perden.","manel carla nico andreu gemma"],
 ["El cadàver del pantà","T9-T10",10,"El Liam cau per un barranc mentre forceja amb el Toni petit. La Naiara, que és mossa, ho sap.","La Zoe, que perd el germà, i tota la família del Toni.","liam tpetit naiara zoe toni"],
 ["El secret del Fede","T10",10,"Guarda un mòbil amagat i fotografia la Gemma mentre dorm. Encara no sabem per què.","La Gemma, a punt de marxar de viatge amb ell.","fede gemma cinta"]];
-const M=[[1,"ferran","Germà de l’Andreu. Mor en un accident de trànsit abans del primer capítol."],[1,"Pilar","Mare de la Marta. El Litus n’amaga la mort."],[3,"irene","Parella del Vicenç. Mor d’una malaltia."],[4,"Gabriel","Germà de l’Hèctor, a qui acull l’Ivan."],[4,"Paco","Pare de la Noe."],[4,"eudald","Parella de la Gemma. Mor en un accident."],[5,"Amàlia","Mare de la Cati. Li deixa una mansió."],[6,"quim","De la colla. Tornarà a aparèixer per acompanyar l’Agustí."],[7,"virginia","Filla secreta del Quim."],[7,"bet","Mare de la Naiara i el Toni petit. Es descobreix que feia temps que era morta."],[7,"ainhoa","Parella del Litus. Mor al final de la temporada."],[8,"Matilde","Tieta de la Gina. La seva herència divideix la família."],[9,"liam","Germà de la Zoe."],[10,"agusti","El pare que va criar el Marcel. Gran amic del Quim i de l’Eva. Tenia un tumor cerebral."]];
-const A=Object.fromEntries("andreu Marc Cartes|gemma Àurea Márquez|marta Sílvia Bel|miquel Eduard Farelo|silvia Montse Germán|jordi Andrés Herrera|eva Alicia González Laá|quim Jordi Rico|noe Elena Gadel|cati Olalla Moreno|litus Pepo Blasco|ivan Roger Coma|toni David Vert|manel Biel Montoro|carla Sara Diego|patri Lua Amat|marc Marco H. Medina|anna Ángela Cervantes|eloi Enric Auquer|marcel Nil Cardoner|naiara Daniela Brown|tpetit Oriol Cervera|valeri Jan Serra|lena Maria Morera|virginia Alexandra Pino|vicenc Manel Barceló|joana Marta Angelat|helena Cristina Genebat|paz Anna Güell|irene Ana Gracia|agusti Marc Rodríguez|xesca Núria Gago|gina Meritxell Huertas|lidia Míriam Alamany|carles Jordi Díaz|marga Maria Molins|celia Sara Espígul|quique Biel Duran|cristina Carlota Olcina|bruno Javier Beltrán|pili Ester Cort|marina Miriam Iscla|neus Mercè Martínez|cesc Marc Martínez|eudald Joan Carreras|fede Xavier Ricart|cinta Olga Onrubia|salva Ernest Villegas|david Sergi Torrecilla|claudia Carme Conesa|mateu Ernesto Collado|josep Pere Ponce|lluc Jordi Llovet|bibi Betsy Túrnez|vero Xènia Reguant|edu Artur Busquets|aitor Carlos Troya|ricky Albert Ausellé|jon Paul Berrondo|clara Belén Fabra|esteve Tucho Garçon|empar Rosa Boladeras|maurici Francesc Ferrer|emili Xavi Mira|francesc Eduard Buch|miqui Adrià Collado|xavier Pau Roca|gloria Sandra Monclús|pep Santi Ricart|santi Òscar Rabadán|ainhoa Gemma Brió|alfred Xavier Frau|kilian Albert Prat|diana Mercè Arànega|itziar Mar Ulldemolins|foix Nausicaa Bonnín|iker Jan D. Casablancas|sabina Anna Gras|liam Guillem Font|karim Moha Amazian|korinna Mar Isern|juli Aleix Melé".split("|").map(x=>[x.slice(0,x.indexOf(" ")),x.slice(x.indexOf(" ")+1)]));
+const M=[[1,"ferran","Germà de l’Andreu. Mor en un accident de trànsit abans del primer capítol."],[1,"Pilar","Mare de la Marta. El Litus n’amaga la mort."],[3,"irene","Parella del Vicenç. Mor d’una malaltia."],[4,"gabriel","Parella de l’Ivan i germà de l’Hèctor, a qui l’Ivan acull."],[4,"Paco","Pare de la Noe."],[4,"eudald","Parella de la Gemma. Mor en un accident."],[5,"Amàlia","Mare de la Cati. La deshereta i ho deixa tot al Marc."],[6,"quim","De la colla. Tornarà a aparèixer per acompanyar l’Agustí."],[7,"virginia","Filla secreta del Quim."],[7,"bet","Mare de la Naiara i el Toni petit. Es descobreix que feia temps que era morta."],[7,"ainhoa","Parella del Litus. Mor al final de la temporada."],[8,"Matilde","Tieta de la Gina. La seva herència divideix la família."],[9,"liam","Germà de la Zoe."],[10,"agusti","El pare que va criar el Marcel. Gran amic del Quim i de l’Eva. Tenia un tumor cerebral."]];
+const A=Object.fromEntries("andreu Marc Cartes|gemma Àurea Márquez|marta Sílvia Bel|miquel Eduard Farelo|silvia Montse Germán|jordi Andrés Herrera|eva Alicia González Laá|quim Jordi Rico|noe Elena Gadel|cati Olalla Moreno|litus Pepo Blasco|ivan Roger Coma|toni David Vert|manel Biel Montoro|carla Sara Diego|patri Lua Amat|marc Marco H. Medina|anna Ángela Cervantes|eloi Enric Auquer|marcel Nil Cardoner|naiara Daniela Brown|tpetit Oriol Cervera|valeri Jan Serra|lena Maria Morera|virginia Alexandra Pino|vicenc Manel Barceló|joana Marta Angelat|helena Cristina Genebat|paz Anna Güell|irene Ana Gracia|agusti Marc Rodríguez|xesca Núria Gago|gina Meritxell Huertas|lidia Míriam Alamany|carles Jordi Díaz|marga Maria Molins|celia Sara Espígul|quique Biel Duran|cristina Carlota Olcina|bruno Javier Beltrán|pili Ester Cort|marina Miriam Iscla|neus Mercè Martínez|cesc Marc Martínez|eudald Joan Carreras|fede Xavier Ricart|cinta Olga Onrubia|salva Ernest Villegas|david Sergi Torrecilla|claudia Carme Conesa|mateu Ernesto Collado|josep Pere Ponce|lluc Jordi Llovet|bibi Betsy Túrnez|vero Xènia Reguant|edu Artur Busquets|aitor Carlos Troya|ricky Albert Ausellé|gabriel Aitor Galisteo|jon Paul Berrondo|clara Belén Fabra|esteve Tucho Garçon|empar Rosa Boladeras|maurici Francesc Ferrer|emili Xavi Mira|francesc Eduard Buch|miqui Adrià Collado|xavier Pau Roca|gloria Sandra Monclús|pep Santi Ricart|santi Òscar Rabadán|ainhoa Gemma Brió|alfred Xavier Frau|kilian Albert Prat|diana Mercè Arànega|itziar Mar Ulldemolins|foix Nausicaa Bonnín|iker Jan D. Casablancas|sabina Anna Gras|liam Guillem Font|karim Moha Amazian|korinna Mar Isern|juli Aleix Melé".split("|").map(x=>[x.slice(0,x.indexOf(" ")),x.slice(x.indexOf(" ")+1)]));
 const out=(u,t)=>`<a class="out" href="${u}" target="_blank" rel="noopener">${t} ↗</a>`;
 const K={l:["Amors","--red"],f:["Família","--fam"],a:["Amistat i feina","--ami"],k:["Conflictes","--con"]},G={c:"#b4b5b5",f:"#cbcbc9",j:"#dcdcda",a:"#e6e6e3",r:"#a29d99"};
 const $=i=>document.getElementById(i),R=a=>a[Math.random()*a.length|0];
@@ -396,7 +411,7 @@ if(!(S.b in from)){$("path").innerHTML="<strong>No hi ha cap camí</strong><p>Fi
 let h="",c=S.b,n=0;while(from[c]){h=`<p style="--k:var(${K[from[c].e.t][1]})">${tx(from[c].e)}</p>`+med(c)+h;c=from[c].c;n++}
 $("path").innerHTML=`<strong>${n?`Els separ${n>1?"en":"a"} ${n} ${n>1?"passos":"pas"}`:"És la mateixa persona"}</strong>`+med(S.a)+h}
 function temps(){$("te").innerHTML=T.map((t,j)=>j<S.lim?`<article><h3>T${j+1}<small>${t[0]}</small></h3><dl>${["Amors i ruptures","Família i secrets","Feina, delictes i drames","Com acaba"].map((h,k)=>`<dt>${h}</dt><dd>${t[k+1]}</dd>`).join("")}</dl><p>${out(`https://www.3cat.cat/3cat/com-si-fos-ahir/capitols/temporada/${j+1}/`,`Capítols de la T${j+1} a 3Cat`)}</p></article>`:`<article class="lock"><h3>T${j+1}</h3><p>Amagada per evitar espòilers.</p></article>`).join("")}
-const FEM=new Set("gemma marta silvia eva noe cati carla patri anna julia naiara lena zoe virginia joana helena paz irene xesca gina lidia marga celia cristina pili marina raquel neus cinta laia vero empar gloria janina martina clara ainhoa diana itziar foix cloe sabina korinna etna claudia ona flavia bibi bet".split(" "));
+const FEM=new Set("gemma marta silvia eva noe cati carla patri anna julia naiara lena zoe virginia joana helena paz irene xesca gina lidia marga celia cristina pili marina raquel neus cinta laia vero empar gloria janina martina clara ainhoa diana itziar foix cloe sabina korinna etna maite feli claudia ona flavia bibi bet".split(" "));
 const art=i=>/^[aeiouh]/.test(norm(nm(i)))?"l’"+nm(i):(FEM.has(i)?"la ":"el ")+nm(i);
 const more=n=>n?`<article><span></span><p>${n>1?"N’hi ha "+n+" més, amagats":"N’hi ha un més, amagat"} per evitar espòilers.</p></article>`:"";
 function grans(){const b=B.filter(x=>x[2]<=S.lim);$("gr").innerHTML=b.map(([t,q,,x,y,c])=>`<article><span class="s">${q}</span><div><h3>${t}</h3><p>${x}</p></div><div><small>A qui va esquitxar</small><p>${y}</p><div class="ch">${c.split(" ").filter(has).map(i=>`<button data-id="${i}">${nm(i)}</button>`).join("")}</div></div></article>`).join("")+more(B.length-b.length)}
@@ -410,8 +425,8 @@ const bx=(x,t="",c="")=>x?`<div class="bx ${c}">${t?`<span>${t}</span>`:""}${x}<
 function mapa(){const l=S.lim,ed={jordi:[1,"ex"],silvia:[5,"ex"],toni:[5,l>7?"ex":"junts"],gemma:[1,"ex"],andreu:[1,"embolic"],marta:[1,"ex"],miquel:[1,l>9?"pausa":"parella"]},top=MC.slice(0,8),g=(c,x)=>`<div class="${c}">${x}</div>`,j=(...a)=>a.map(i=>nb(i)).join("");
 $("mg").innerHTML=top.map(i=>g("up",has(i)?loves(i):"")).join("")
 +top.map(i=>g("",nd(i)+(ed[i]&&ed[i][0]<=l?`<div class="e"><b>${ed[i][1]}</b></div>`:""))).join("")
-+[["dn fam",bx(j("anna"),"Filla de tots dos")],["dn fam",bx(j("eloi"),"Fill de tots dos")],["dn fam",bx(j("naiara","tpetit"),"Fills")],["dn fam",bx(j("manel"),"Fill adoptat amb l’Andreu")],["",`<div class="v"><b>embolic</b></div>`+nd("eva")+(l>1?`<div class="e"><b>${l>5?"ex":"parella"}</b></div>`:"")],["",`<div class="v fa"><b>germans</b></div>`+nd("litus")],["dn fam",bx(j("guillem"),"Fill de tots dos")],["dn fam",bx(j("eric"),"Fill de la Noe i el David")+"<br>"+bx("<span>Mari Carmen i Paco"+(l>3?" †":"")+"</span>","Pares")]].map(x=>g(...x)).join("")
-+[["dn solt",bx(j("quim","cati","xesca"),l>2?"El trio":"De la colla, i la dona","am")+"<br>"+bx(j("marc","marcel","virginia"),l>5?"Fills del Quim":"Fill del Quim i la Cati")+"<br>"+bx(nb("ferran")+j("vicenc","joana","helena"),"Els Vilella, família de l’Andreu")],["dn solt",bx(nb("ivan")+(has("ivan")?loves("ivan"):""),l>1?l>4?"Millor amic de la Sílvia, i els seus amors":"Millor amic de la Sílvia":"","am")+"<br>"+bx(j("diana","hector"),l>7?"Madrastra i tutelat de l’Ivan":"Tutelat de l’Ivan")],["dn solt",bx(j("zoe","liam"),"La parella del Toni petit i el germà d’ella")+"<br>"+bx(j("karim"),"Parella de la Naiara")+"<br>"+bx(j("bet","ainhoa"),"La mare i la impostora")],["dn",bx(j("carla"),l>8?"Exparella del Manel":"Parella del Manel","am")+"<br>"+bx(j("nico","patri"),l>5?"Fill i germana del Manel":"Germana del Manel")],["dn",bx(loves("eva"),"Amors de l’Eva","am")+"<br>"+bx(j("agusti"),"Gran amic. Va criar el Marcel")+"<br>"+bx(j("julia"),"Filla")],["dn",bx(loves("litus"),"Amors del Litus","am")+"<br>"+bx(j("ismael","alfred"),l>9?"Fill i germà retrobat":"Fill")],["dn solt",bx(j("carles","valeri","lena","marga"),l>9?"Dues famílies i una parella: el Valeri i la Lena":"Família de la Gina")+"<br>"+bx(j("gina","lidia"),"Cosines")],["dn solt",bx(j("celia","quique","cristina","bruno"),"Parelles creuades","am")+"<br>"+bx(j("itziar","foix","cloe","iker"),"La Barnateca")]].map(x=>g(x[0],x[1].replace(/^(<br>)+|(<br>)+$/g,"").replace(/(<br>)+/g,"<br>"))).join("")}
++[["dn fam",bx(j("anna"),"Filla de tots dos")],["dn fam",bx(j("eloi"),"Fill de tots dos")],["dn fam",bx(j("naiara","tpetit"),"Fills")],["dn fam",bx(j("manel"),"Fill adoptat amb l’Andreu")],["",`<div class="v"><b>embolic</b></div>`+nd("eva")+`<div class="e"><b>${l>5?"ex":"parella"}</b></div>`],["",`<div class="v fa"><b>germans</b></div>`+nd("litus")],["dn fam",bx(j("guillem"),"Fill de tots dos")],["dn fam",bx(j("eric"),"Fill de la Noe i el David")+"<br>"+bx("<span>Mari Carmen i Paco"+(l>3?" †":"")+"</span>","Pares")]].map(x=>g(...x)).join("")
++[["dn solt",bx(j("quim","cati","xesca"),l>2?"El trio":"De la colla, i la dona","am")+"<br>"+bx(j("marc","marcel","virginia"),l>5?"Fills del Quim":"Fill del Quim i la Cati")+"<br>"+bx(nb("ferran")+j("vicenc","joana","helena"),"Els Vilella, família de l’Andreu")],["dn solt",bx(nb("ivan")+(has("ivan")?loves("ivan"):""),l>1?l>4?"Millor amic de la Sílvia, i els seus amors":"Millor amic de la Sílvia":"","am")+"<br>"+bx(j("diana","hector"),l>7?"Madrastra i tutelat de l’Ivan":"Tutelat de l’Ivan")],["dn solt",bx(j("zoe","liam"),"La parella del Toni petit i el germà d’ella")+"<br>"+bx(j("karim"),"Parella de la Naiara")+"<br>"+bx(j("bet","ainhoa"),"La mare i la impostora")],["dn",bx(j("carla"),l>8?"Exparella del Manel":"Parella del Manel","am")+"<br>"+bx(j("nico","patri"),l>5?"Fill i germana del Manel":"Germana del Manel")],["dn",bx(loves("eva"),"Amors de l’Eva","am")+"<br>"+bx(j("agusti"),"Gran amic. Va criar el Marcel")+"<br>"+bx(j("julia"),"Filla")],["dn",bx(loves("litus"),"Amors del Litus","am")+"<br>"+bx(j("ismael","alfred"),l>9?"Fill i germà retrobat":"Fill")],["dn solt",bx(j("carles","valeri","lena","marga"),l>9?"Dues famílies i una parella: el Valeri i la Lena":"Família de la Gina")+"<br>"+bx(j("gina","lidia"),l>7?"Cosines":"Tieta del Valeri")],["dn solt",bx(j("celia","quique","cristina","bruno"),"Parelles creuades","am")+"<br>"+bx(j("itziar","foix","cloe","iker"),"La Barnateca")]].map(x=>g(x[0],x[1].replace(/^(<br>)+|(<br>)+$/g,"").replace(/(<br>)+/g,"<br>"))).join("")}
 let Z=0;function zoom(){const m=$("map"),g=$("mg");g.style.zoom=Z?m.clientWidth/1104:1;$("zm").textContent=Z?"Ampliar":"Veure’l sencer";if(!Z)m.scrollLeft=(g.scrollWidth-m.clientWidth)*.55}
 let Q=null;
 function ask(){const love=lk().filter(e=>e.t=="l"),e=R(love),[x,y]=Math.random()<.5?[e.a,e.b]:[e.b,e.a],bad=new Set(of(x).map(k=>k.o));bad.add(x);
