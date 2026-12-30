@@ -30,11 +30,13 @@ h1{font-size:clamp(32px,5vw,50px);font-weight:500}.top p{margin:6px 0 0;max-widt
 nav{display:flex;gap:4px;margin-top:16px;overflow-x:auto}
 nav button{flex:none;border:0;background:none;color:#fff;font-weight:600;min-height:46px;padding:0 16px;border-radius:4px 4px 0 0}
 nav button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+@media(max-width:760px){nav{flex-wrap:wrap;gap:6px;overflow:visible;padding-bottom:16px;margin-top:12px}
+nav button{flex:1 1 21%;padding:0 2px;min-height:44px;font-size:15px;border-radius:4px;background:#ffffff14}nav button:nth-child(-n+3){flex-basis:30%}nav button:nth-child(4){flex-basis:27%}nav button:nth-child(7){flex-basis:12%}}
 main{padding-block:20px 48px}
 </style>
 <header><div class="w"><div class="top"><div><h1>Els embolics del Com si fos avui</h1><p>Toca un personatge i mira amb qui s’ha estimat, barallat i compartit secrets.</p></div>
 <div class="lim"><label for="lim"><span>Fins on has vist?</span><output id="lo" for="lim"></output></label><input id="lim" type="range" min="1" max="10" value="10"><small id="ln"></small></div></div>
-<nav role="tablist" id="nav"><button role="tab" data-v="m">Mapa</button><button role="tab" data-v="p">Personatges</button><button role="tab" data-v="g">Grans embolics</button><button role="tab" data-v="t">Temporades</button><button role="tab" data-v="d">Comiats</button><button role="tab" data-v="c">Connecta</button><button role="tab" data-v="j">Joc</button></nav></div></header>
+<nav role="tablist" id="nav"><button role="tab" data-v="m">Mapa</button><button role="tab" data-v="p">Personatges</button><button role="tab" data-v="g">Embolics</button><button role="tab" data-v="t">Temporades</button><button role="tab" data-v="d">Comiats</button><button role="tab" data-v="c">Connecta</button><button role="tab" data-v="j">Joc</button></nav></div></header>
 <main class="w">
 <style>
 .pick{display:flex;gap:10px;align-items:center;margin-bottom:12px}.pick input{flex:1;height:46px;border:1px solid #22232555;border-radius:4px;background:var(--card);padding:0 18px;font-size:16px}
