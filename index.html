@@ -25,17 +25,22 @@ button,select,input{font:inherit;color:inherit}button{cursor:pointer}
 header{background:var(--blue);color:#fff;padding-block:20px 0}
 .top{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:end;justify-content:space-between}
 h1{font-size:clamp(32px,5vw,50px);font-weight:500}.top p{margin:6px 0 0;max-width:52ch}
-.lim{flex:0 1 330px}.lim label{display:flex;justify-content:space-between;font-weight:600}
-.lim input{width:100%;height:44px;accent-color:#c8505a;margin:0}.lim small{display:block;font-size:14px;margin-top:-6px}
+.lim{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:flex-end;max-width:330px}
+.lim label{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px}.lim small{flex-basis:100%;font-size:14px;text-align:right}.lim small:empty{display:none}
+.lim select,#mb,#who{height:44px;border:1px solid #ffffff40;border-radius:4px;background:#ffffff14 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center/12px;color:#fff;padding:0 34px 0 14px;font-weight:600;font-size:16px;appearance:none;-webkit-appearance:none}
+.lim option,#who option{color:#222325;background:#fff}#mb,#who{display:none}
 nav{display:flex;gap:4px;margin-top:16px;overflow-x:auto}
 nav button{flex:none;border:0;background:none;color:#fff;font-weight:600;min-height:46px;padding:0 16px;border-radius:4px 4px 0 0}
 header{border-bottom:5px solid var(--red)}header nav button[aria-selected=true]{background:var(--red);color:#fff}
-@media(max-width:760px){nav{flex-wrap:wrap;gap:6px;overflow:visible;padding-bottom:16px;margin-top:12px}
-nav button{flex:1 1 21%;padding:0 2px;min-height:44px;font-size:15px;border-radius:4px;background:#ffffff14}nav button:nth-child(-n+3){flex-basis:30%}nav button:nth-child(4){flex-basis:27%}nav button:nth-child(7){flex-basis:12%}}
+@media(max-width:760px){header{position:relative;padding-block:16px 14px;z-index:5}.top{gap:12px}.lim{flex:1 1 100%;max-width:none;justify-content:space-between}.lim small{text-align:left}
+#mb{display:block;background-color:var(--red);min-width:148px;text-align:left}
+nav{display:none;position:absolute;left:0;right:0;top:100%;margin:0;padding:6px max(4vw,16px) 12px;background:var(--blue);border-bottom:5px solid var(--red)}nav.on{display:grid;gap:0}
+nav button{text-align:left;min-height:48px;border-radius:0;padding:0 12px;border-bottom:1px solid #ffffff1f}
+#who{display:block;flex:1;background-color:var(--ink)}#q,#vp .orla{display:none}}
 main{padding-block:20px 48px}
 </style>
 <header><div class="w"><div class="top"><div><h1>Els embolics del Com si fos avui</h1><p>Toca un personatge i mira amb qui s’ha estimat, barallat i compartit secrets.</p></div>
-<div class="lim"><label for="lim"><span>Fins on has vist?</span><output id="lo" for="lim"></output></label><input id="lim" type="range" min="1" max="10" value="10"><small id="ln"></small></div></div>
+<div class="lim"><button id="mb" aria-expanded="false" aria-controls="nav"><span id="ml">Mapa</span></button><label for="lim"><span>Vist fins a</span><select id="lim"><option value="1">T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option><option value="6">T6</option><option value="7">T7</option><option value="8">T8</option><option value="9">T9</option><option value="10" selected>T10</option></select></label></div></div>
 <nav role="tablist" id="nav"><button role="tab" data-v="m">Mapa</button><button role="tab" data-v="p">Personatges</button><button role="tab" data-v="g">Embolics</button><button role="tab" data-v="t">Temporades</button><button role="tab" data-v="d">Comiats</button><button role="tab" data-v="c">Connecta</button><button role="tab" data-v="j">Joc</button></nav></div></header>
 <main class="w">
 <style>
@@ -82,7 +87,7 @@ main{padding-block:20px 48px}
 <section id="vm"><div class="mh"><p>Al centre, la colla i les seves parelles. A dalt, els altres amors. A baix, fills, família i més embolics. Toca un nom per obrir-ne la fitxa.</p><button class="btn" id="zm">Veure’l sencer</button></div>
 <div class="map" id="map" tabindex="0" aria-label="Mapa de personatges"><div id="mg"></div></div>
 <p class="key"><span><i style="background:var(--ink)"></i>La colla</span><span><i style="border-top:2px solid var(--red);height:0;vertical-align:4px"></i>Amor o embolic</span><span><i style="border-top:1.25px solid var(--ink);height:0;vertical-align:4px"></i>Família</span><span>† Ha mort</span><span>T5: des de la temporada 5</span><span>ara: parella actual</span></p></section>
-<section id="vp"><div class="pick"><input id="q" type="search" placeholder="Busca un personatge" aria-label="Busca un personatge" autocomplete="off"><button class="btn" id="rnd">A l’atzar</button></div>
+<section id="vp"><div class="pick"><select id="who" aria-label="Tria un personatge"></select><input id="q" type="search" placeholder="Busca un personatge" aria-label="Busca un personatge" autocomplete="off"><button class="btn" id="rnd">A l’atzar</button></div>
 <div class="orla" id="orla"></div>
 <div class="two"><div class="net"><div class="fil" id="fil"></div><div id="st"></div></div><article class="fit" id="fit" aria-live="polite"></article></div></section>
 <style>
@@ -400,7 +405,9 @@ const face=i=>`<span class="f" style="--c:${G[P[i][2]]}" aria-hidden="true">${i=
 const med=(i,x="",in2="")=>`<button class="m ${dead(i)?"dead":""}" data-id="${i}" ${x}>${face(i)}<b>${nm(i)}${dead(i)?" †":""}</b>${in2}</button>`;
 const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const save=()=>{try{localStorage.comsi=JSON.stringify(S)}catch{}};
-function orla(){const q=norm($("q").value);$("orla").innerHTML=ids().filter(i=>norm(nm(i)).includes(q)).map(i=>med(i,`aria-pressed="${i==S.id}"`)).join("")||"<p>No hi ha cap personatge amb aquest nom fins a la temporada triada.</p>"}
+const NM={m:"Mapa",p:"Personatges",g:"Embolics",t:"Temporades",d:"Comiats",c:"Connecta",j:"Joc"};
+const menu=o=>{$("nav").classList.toggle("on",o);$("mb").setAttribute("aria-expanded",o)};
+function orla(){$("who").innerHTML=ids().sort((a,b)=>nm(a).localeCompare(nm(b),"ca")).map(i=>`<option value="${i}" ${i==S.id?"selected":""}>${nm(i)}${dead(i)?" †":""}</option>`).join("");const q=norm($("q").value);$("orla").innerHTML=ids().filter(i=>norm(nm(i)).includes(q)).map(i=>med(i,`aria-pressed="${i==S.id}"`)).join("")||"<p>No hi ha cap personatge amb aquest nom fins a la temporada triada.</p>"}
 function net(){const all=of(S.id),m={};all.filter(e=>S.t.includes(e.t)).forEach(e=>m[e.o]??=e);const n=Object.values(m),big=n.length>9;
 $("fil").innerHTML=Object.entries(K).map(([k,[t,c]])=>`<button data-t="${k}" style="--k:var(${c})" aria-pressed="${S.t.includes(k)}">${t} ${all.filter(e=>e.t==k).length}</button>`).join("");
 const pos=n.map((e,j)=>{const g=j/n.length*6.283-1.571,r=big&&j%2?.62:1;return[50+38*r*Math.cos(g),50+40*r*Math.sin(g)]});
@@ -435,14 +442,14 @@ function ask(){const love=lk().filter(e=>e.t=="l"),e=R(love),[x,y]=Math.random()
 const o=[y],pool=ids().filter(i=>!bad.has(i)&&P[i][2]!="j");while(o.length<4&&pool.length)o.push(pool.splice(Math.random()*pool.length|0,1)[0]);Q={x,y,e,o:o.sort(()=>Math.random()-.5),d:null};game()}
 function game(){$("sc").textContent=S.n?`Portes ${S.ok} encerts de ${S.n}.`:"Encerta la parella, l’amant o l’embolic.";const{x,y,e,o,d}=Q;
 $("game").innerHTML=`${face(x)}<h2>Amb qui ha tingut una història ${art(x)}?</h2><div class="op">${o.map(i=>`<button data-o="${i}" ${d?"disabled":""} class="${d&&i==y?"ok":d==i?"ko":""}">${nm(i)}</button>`).join("")}</div>${d?`<p><b>${d==y?"Correcte!":"No: era "+art(y)+"."}</b> ${tx(e)} (T${e.s})</p><button class="btn" id="nx">Una altra</button>`:""}`}
-function draw(){$("lim").value=S.lim;$("lo").textContent="T"+S.lim;$("ln").textContent=S.lim==10?"Ho veus tot, fins al 29 de desembre de 2026.":`Amaguem el que passa a partir de la T${S.lim+1} i com acaba cada història.`;
-if(!has(S.id))S.id="marta";for(const b of $("nav").children)b.setAttribute("aria-selected",b.dataset.v==S.v);if(!"mpgtdcj".includes(S.v))S.v="m";for(const v of"mpgtdcj")$("v"+v).hidden=v!=S.v;
+function draw(){$("lim").value=S.lim;
+$("ml").textContent=NM[S.v]||"Mapa";if(!has(S.id))S.id="marta";for(const b of $("nav").children)b.setAttribute("aria-selected",b.dataset.v==S.v);if(!"mpgtdcj".includes(S.v))S.v="m";for(const v of"mpgtdcj")$("v"+v).hidden=v!=S.v;
 if(S.v=="m")mapa();if(S.v=="p"){orla();net();fit()}if(S.v=="g")grans();if(S.v=="d")morts();if(S.v=="c")path();if(S.v=="t")temps();if(S.v=="j"){if(!Q||Q.e.s>S.lim||!Q.o.every(has))ask();else game()}save()}
 function go(i){const l=$("orla").scrollLeft;const o=S.v;S.id=i;S.v="p";draw();if(o!="p")scrollTo(0,0);$("orla").scrollLeft=l;try{history.replaceState(null,"","#"+i)}catch{}}
-document.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;const d=b.dataset;
+document.addEventListener("click",ev=>{const b=ev.target.closest("button");if(b?.id=="mb"){menu(!$("nav").classList.contains("on"));return}menu(false);if(!b)return;const d=b.dataset;
 if(d.id)go(d.id);else if(d.v){S.v=d.v;draw();if(d.v=="m")zoom();try{history.replaceState(null,"","#")}catch{}}else if(b.id=="zm"){Z=!Z;zoom()}else if(d.t){S.t=S.t.includes(d.t)?S.t.replace(d.t,""):S.t+d.t;net();save()}else if(d.o){Q.d=d.o;S.n++;if(d.o==Q.y)S.ok++;game();save();$("nx").focus()}
 else if(b.id=="nx")ask();else if(b.id=="rnd"){$("q").value="";go(R(ids().filter(i=>i!=S.id)))}else if(b.id=="mix"){S.a=R(ids());S.b=R(ids().filter(i=>i!=S.a));path();save()}});
-$("q").addEventListener("input",orla);$("lim").addEventListener("input",e=>{S.lim=+e.target.value;draw()});
+$("q").addEventListener("input",orla);$("who").addEventListener("change",e=>go(e.target.value));addEventListener("keydown",e=>{if(e.key=="Escape")menu(false)});$("lim").addEventListener("input",e=>{S.lim=+e.target.value;draw()});
 for(const k of["a","b"])$(k).addEventListener("change",e=>{S[k]=e.target.value;path();save()});
 addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(P[h])go(h)});
 const start=d=>{if(d&&d.v)S={...S,...d};const h=location.hash.slice(1);S.v=d&&d.v?S.v:"m";if(P[h]&&has(h)){S.id=h;S.v="p"}draw();zoom()};
