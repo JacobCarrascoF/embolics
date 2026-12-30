@@ -12,7 +12,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#e9e9e7;--ink:#222325;--card:#f8f8f6;--blue:#2b2c2f;--red:#8a3a34;--soft:#66676b;--line:#2223251f;--fam:#222325;--ami:#66676b;--con:#66676b}
+:root{--bg:#e9e9e7;--ink:#222325;--card:#f8f8f6;--blue:#242528;--red:#8c2630;--soft:#66676b;--line:#2223251f;--fam:#222325;--ami:#66676b;--con:#66676b}
 *{box-sizing:border-box;min-width:0}
 body{color-scheme:light;margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
 b{font-weight:600}h1,h2,h3{font-weight:500;letter-spacing:-.02em;font-family:"Instrument Sans",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
@@ -26,10 +26,10 @@ header{background:var(--blue);color:#fff;padding-block:20px 0}
 .top{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:end;justify-content:space-between}
 h1{font-size:clamp(32px,5vw,50px);font-weight:500}.top p{margin:6px 0 0;max-width:52ch}
 .lim{flex:0 1 330px}.lim label{display:flex;justify-content:space-between;font-weight:600}
-.lim input{width:100%;height:44px;accent-color:#e9e9e7;margin:0}.lim small{display:block;font-size:14px;margin-top:-6px}
+.lim input{width:100%;height:44px;accent-color:#c8505a;margin:0}.lim small{display:block;font-size:14px;margin-top:-6px}
 nav{display:flex;gap:4px;margin-top:16px;overflow-x:auto}
 nav button{flex:none;border:0;background:none;color:#fff;font-weight:600;min-height:46px;padding:0 16px;border-radius:4px 4px 0 0}
-nav button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+header{border-bottom:5px solid var(--red)}header nav button[aria-selected=true]{background:var(--red);color:#fff}
 @media(max-width:760px){nav{flex-wrap:wrap;gap:6px;overflow:visible;padding-bottom:16px;margin-top:12px}
 nav button{flex:1 1 21%;padding:0 2px;min-height:44px;font-size:15px;border-radius:4px;background:#ffffff14}nav button:nth-child(-n+3){flex-basis:30%}nav button:nth-child(4){flex-basis:27%}nav button:nth-child(7){flex-basis:12%}}
 main{padding-block:20px 48px}
@@ -40,12 +40,12 @@ main{padding-block:20px 48px}
 <main class="w">
 <style>
 .pick{display:flex;gap:10px;align-items:center;margin-bottom:12px}.pick input{flex:1;height:46px;border:1px solid #22232555;border-radius:4px;background:var(--card);padding:0 18px;font-size:16px}
-.btn{border:0;background:var(--ink);color:#fff;font-weight:600;border-radius:4px;min-height:46px;padding:0 20px;flex:none}
+.btn{border:0;background:var(--red);color:#fff;font-weight:600;border-radius:4px;min-height:46px;padding:0 20px;flex:none}
 .orla{display:flex;gap:4px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin}
 .m{flex:none;width:82px;border:0;background:none;padding:4px 0;font-size:14px;font-weight:600;line-height:1.15;text-align:center}
 .f{display:grid;place-items:center;width:54px;height:66px;margin:0 auto 5px;border-radius:50%;background:var(--c);color:#222325;font:500 21px "Instrument Sans",sans-serif;box-shadow:0 0 0 1px #22232540}
-.m[aria-pressed=true] .f{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink)}
-.dead .f{background:none;border:1px dashed #22232588;box-shadow:none;color:var(--soft)}#st .dead .f{background:var(--card)}#st .me .f{background:var(--ink);color:#fff}
+.m[aria-pressed=true] .f{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--red)}
+.dead .f{background:none;border:1px dashed #22232588;box-shadow:none;color:var(--soft)}#st .dead .f{background:var(--card)}#st .me .f{background:var(--red);color:#fff}
 .two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;align-items:start}
 .net{background:var(--card);border-radius:4px;overflow:hidden}
 .fil{display:flex;flex-wrap:wrap;gap:6px;padding:12px 12px 0}
@@ -57,9 +57,9 @@ main{padding-block:20px 48px}
 #st .me{pointer-events:none}#st .me .f{width:86px;height:104px;font-size:34px;margin:0 auto}
 #st .none{position:absolute;inset:auto 20px 20px;text-align:center}
 .fit{background:var(--card);border-radius:4px;padding:22px}.fit h2{font-size:36px}.fit>p{margin:8px 0 0}
-.now{background:#dcdcd9;color:var(--ink);border-radius:4px;padding:12px 16px;margin:14px 0 0}
+.now{background:var(--red);color:#fff;border-radius:4px;padding:12px 16px;margin:14px 0 0}
 .out{color:var(--ink);font-weight:600;text-underline-offset:4px;display:inline-block;padding:8px 0}footer .out{color:#fff}.fit h3{font-size:20px;margin:20px 0 6px}.fit ul{list-style:none;margin:0;padding:0}
-.fit li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:8px;padding:9px 0;border-top:1px solid var(--line)}.fit li>b:first-child{color:var(--soft)}
+.fit li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:8px;padding:9px 0;border-top:1px solid var(--line)}.fit li>b:first-child{color:var(--red)}
 .fit li button{border:0;background:none;padding:0;font-weight:600;text-decoration:underline;text-underline-offset:3px;min-height:26px}
 @media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -93,12 +93,12 @@ main{padding-block:20px 48px}
 #path>strong{font:500 26px "Instrument Sans",sans-serif;margin-bottom:12px}
 @media(max-width:620px){.sel{grid-template-columns:minmax(0,1fr)}}
 .te{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin-top:18px}
-.te article{background:var(--card);border-radius:4px;padding:20px}.te h3{font-size:40px}.te h3 small{font:600 15px "Instrument Sans",sans-serif;color:var(--soft);margin-left:8px}
+.te article{background:var(--card);border-radius:4px;padding:20px}.te h3{font-size:40px;color:var(--red)}.te h3 small{font:600 15px "Instrument Sans",sans-serif;color:var(--soft);margin-left:8px}
 .te ul{padding-left:18px;margin:10px 0}.te li{margin:5px 0}.te p{margin:12px 0 0;font-weight:600}.te .lock{background:none;border:1px dashed #22232577;display:grid;align-content:center;min-height:150px}
 #game{background:var(--card);border-radius:4px;padding:clamp(20px,4vw,40px);max-width:760px}
 #game .f{margin:0 0 14px 6px}.op{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
 .op button{min-height:56px;border:1px solid #22232555;background:none;border-radius:4px;font-weight:600;padding:6px}.op .ok{background:var(--blue);color:#fff;border-color:var(--blue)}.op .ko{background:var(--red);color:#fff;border-color:var(--red)}
-footer{background:var(--blue);color:#fff;padding-block:22px;font-size:14px}footer p{margin:0;max-width:85ch}
+footer{border-top:5px solid var(--red);background:var(--blue);color:#fff;padding-block:22px;font-size:14px}footer p{margin:0;max-width:85ch}
 </style>
 <section id="vc" hidden><h2 class="big">Quants embolics els separen?</h2><p>Tria dos personatges i busquem el camí més curt entre ells.</p>
 <div class="sel"><select id="a" aria-label="Primer personatge"></select><select id="b" aria-label="Segon personatge"></select><button class="btn" id="mix">Sorprèn-me</button></div><div id="path" aria-live="polite"></div></section>
